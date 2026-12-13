@@ -1,0 +1,721 @@
+{
+  "7JHDRN": {
+    "code": "7JHDRN",
+    "hostId": "p_p15m9lna",
+    "status": "playing",
+    "createdAt": 1797072893813,
+    "players": [
+      {
+        "id": "p_p15m9lna",
+        "name": "Tester",
+        "animal": "fox",
+        "isBot": false,
+        "hand": [
+          {
+            "color": "yellow",
+            "value": "6"
+          },
+          {
+            "color": "green",
+            "value": "4"
+          },
+          {
+            "color": "red",
+            "value": "2"
+          },
+          {
+            "color": "blue",
+            "value": "Rev"
+          },
+          {
+            "color": "red",
+            "value": "5"
+          },
+          {
+            "color": "yellow",
+            "value": "9"
+          },
+          {
+            "color": "red",
+            "value": "5"
+          }
+        ],
+        "saidUno": false
+      },
+      {
+        "id": "bot_1glwuz",
+        "name": "Snowy Owl Bot",
+        "animal": "owl",
+        "isBot": true,
+        "hand": [
+          {
+            "color": "red",
+            "value": "3"
+          },
+          {
+            "color": "blue",
+            "value": "5"
+          },
+          {
+            "color": "green",
+            "value": "2"
+          },
+          {
+            "color": "green",
+            "value": "0"
+          },
+          {
+            "color": "blue",
+            "value": "7"
+          },
+          {
+            "color": "yellow",
+            "value": "4"
+          },
+          {
+            "color": "green",
+            "value": "Skip"
+          }
+        ],
+        "saidUno": false
+      }
+    ],
+    "game": {
+      "deck": [
+        {
+          "color": "green",
+          "value": "6"
+        },
+        {
+          "color": "blue",
+          "value": "8"
+        },
+        {
+          "color": "green",
+          "value": "3"
+        },
+        {
+          "color": "wild",
+          "value": "Wild"
+        },
+        {
+          "color": "green",
+          "value": "7"
+        },
+        {
+          "color": "yellow",
+          "value": "+2"
+        },
+        {
+          "color": "green",
+          "value": "3"
+        },
+        {
+          "color": "green",
+          "value": "Rev"
+        },
+        {
+          "color": "blue",
+          "value": "5"
+        },
+        {
+          "color": "yellow",
+          "value": "2"
+        },
+        {
+          "color": "green",
+          "value": "6"
+        },
+        {
+          "color": "green",
+          "value": "5"
+        },
+        {
+          "color": "yellow",
+          "value": "9"
+        },
+        {
+          "color": "red",
+          "value": "0"
+        },
+        {
+          "color": "blue",
+          "value": "1"
+        },
+        {
+          "color": "red",
+          "value": "6"
+        },
+        {
+          "color": "red",
+          "value": "1"
+        },
+        {
+          "color": "green",
+          "value": "8"
+        },
+        {
+          "color": "yellow",
+          "value": "3"
+        },
+        {
+          "color": "yellow",
+          "value": "Skip"
+        },
+        {
+          "color": "blue",
+          "value": "4"
+        },
+        {
+          "color": "blue",
+          "value": "6"
+        },
+        {
+          "color": "green",
+          "value": "+2"
+        },
+        {
+          "color": "red",
+          "value": "8"
+        },
+        {
+          "color": "yellow",
+          "value": "+2"
+        },
+        {
+          "color": "blue",
+          "value": "8"
+        },
+        {
+          "color": "red",
+          "value": "4"
+        },
+        {
+          "color": "wild",
+          "value": "Wild"
+        },
+        {
+          "color": "green",
+          "value": "8"
+        },
+        {
+          "color": "green",
+          "value": "1"
+        },
+        {
+          "color": "blue",
+          "value": "4"
+        },
+        {
+          "color": "yellow",
+          "value": "8"
+        },
+        {
+          "color": "yellow",
+          "value": "8"
+        },
+        {
+          "color": "red",
+          "value": "6"
+        },
+        {
+          "color": "blue",
+          "value": "6"
+        },
+        {
+          "color": "blue",
+          "value": "+2"
+        },
+        {
+          "color": "yellow",
+          "value": "Rev"
+        },
+        {
+          "color": "red",
+          "value": "3"
+        },
+        {
+          "color": "red",
+          "value": "8"
+        },
+        {
+          "color": "green",
+          "value": "1"
+        },
+        {
+          "color": "yellow",
+          "value": "1"
+        },
+        {
+          "color": "red",
+          "value": "2"
+        },
+        {
+          "color": "blue",
+          "value": "9"
+        },
+        {
+          "color": "green",
+          "value": "+2"
+        },
+        {
+          "color": "red",
+          "value": "Skip"
+        },
+        {
+          "color": "green",
+          "value": "Skip"
+        },
+        {
+          "color": "blue",
+          "value": "+2"
+        },
+        {
+          "color": "blue",
+          "value": "3"
+        },
+        {
+          "color": "yellow",
+          "value": "3"
+        },
+        {
+          "color": "wild",
+          "value": "+4"
+        },
+        {
+          "color": "wild",
+          "value": "+4"
+        },
+        {
+          "color": "yellow",
+          "value": "7"
+        },
+        {
+          "color": "red",
+          "value": "1"
+        },
+        {
+          "color": "green",
+          "value": "9"
+        },
+        {
+          "color": "green",
+          "value": "7"
+        },
+        {
+          "color": "red",
+          "value": "+2"
+        },
+        {
+          "color": "red",
+          "value": "7"
+        },
+        {
+          "color": "blue",
+          "value": "3"
+        },
+        {
+          "color": "blue",
+          "value": "1"
+        },
+        {
+          "color": "wild",
+          "value": "+4"
+        },
+        {
+          "color": "yellow",
+          "value": "5"
+        },
+        {
+          "color": "red",
+          "value": "Skip"
+        },
+        {
+          "color": "red",
+          "value": "+2"
+        },
+        {
+          "color": "green",
+          "value": "4"
+        },
+        {
+          "color": "blue",
+          "value": "Skip"
+        },
+        {
+          "color": "blue",
+          "value": "Rev"
+        },
+        {
+          "color": "yellow",
+          "value": "Rev"
+        },
+        {
+          "color": "yellow",
+          "value": "Skip"
+        },
+        {
+          "color": "green",
+          "value": "2"
+        },
+        {
+          "color": "blue",
+          "value": "9"
+        },
+        {
+          "color": "red",
+          "value": "Rev"
+        },
+        {
+          "color": "yellow",
+          "value": "1"
+        },
+        {
+          "color": "red",
+          "value": "Rev"
+        },
+        {
+          "color": "wild",
+          "value": "Wild"
+        },
+        {
+          "color": "yellow",
+          "value": "6"
+        },
+        {
+          "color": "blue",
+          "value": "0"
+        },
+        {
+          "color": "yellow",
+          "value": "5"
+        },
+        {
+          "color": "wild",
+          "value": "Wild"
+        },
+        {
+          "color": "yellow",
+          "value": "2"
+        },
+        {
+          "color": "green",
+          "value": "9"
+        },
+        {
+          "color": "yellow",
+          "value": "7"
+        },
+        {
+          "color": "red",
+          "value": "7"
+        },
+        {
+          "color": "yellow",
+          "value": "0"
+        },
+        {
+          "color": "green",
+          "value": "Rev"
+        },
+        {
+          "color": "red",
+          "value": "4"
+        },
+        {
+          "color": "blue",
+          "value": "2"
+        },
+        {
+          "color": "blue",
+          "value": "2"
+        },
+        {
+          "color": "red",
+          "value": "9"
+        },
+        {
+          "color": "red",
+          "value": "9"
+        },
+        {
+          "color": "blue",
+          "value": "7"
+        },
+        {
+          "color": "yellow",
+          "value": "4"
+        },
+        {
+          "color": "green",
+          "value": "5"
+        },
+        {
+          "color": "wild",
+          "value": "+4"
+        }
+      ],
+      "discard": [
+        {
+          "color": "blue",
+          "value": "Skip"
+        }
+      ],
+      "activeColor": "blue",
+      "turnIndex": 0,
+      "direction": 1,
+      "winnerId": null,
+      "lastAction": "Match started! Play a matching card."
+    }
+  },
+  "JXZMGX": {
+    "code": "JXZMGX",
+    "hostId": "p_6bbfyjvs",
+    "status": "lobby",
+    "createdAt": 1797073264117,
+    "players": [
+      {
+        "id": "p_6bbfyjvs",
+        "name": "Javohir",
+        "animal": "fox",
+        "isBot": false,
+        "hand": [
+          {
+            "color": "yellow",
+            "value": "8"
+          },
+          {
+            "color": "yellow",
+            "value": "Skip"
+          },
+          {
+            "color": "blue",
+            "value": "1"
+          },
+          {
+            "color": "blue",
+            "value": "3"
+          },
+          {
+            "color": "green",
+            "value": "Skip"
+          },
+          {
+            "color": "green",
+            "value": "6"
+          }
+        ],
+        "saidUno": false
+      },
+      {
+        "id": "p_xwhfqxm3",
+        "name": "Javohir",
+        "animal": "hare",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": null
+  },
+  "ZYHXQY": {
+    "code": "ZYHXQY",
+    "hostId": "rps_1797158704520",
+    "status": "lobby",
+    "createdAt": 1797158704534,
+    "players": [
+      {
+        "id": "rps_1797158704520",
+        "name": "Duelist",
+        "animal": "fox",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": null
+  },
+  "579CGD": {
+    "code": "579CGD",
+    "hostId": "heist_1797158715857",
+    "status": "lobby",
+    "createdAt": 1797158715860,
+    "players": [
+      {
+        "id": "heist_1797158715857",
+        "name": "Agent",
+        "animal": "wolf",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": null
+  },
+  "DEAK35": {
+    "code": "DEAK35",
+    "hostId": "rps_1797158775938",
+    "status": "lobby",
+    "createdAt": 1797158775941,
+    "players": [
+      {
+        "id": "rps_1797158775938",
+        "name": "Duelist",
+        "animal": "fox",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": null
+  },
+  "V9S57J": {
+    "code": "V9S57J",
+    "hostId": "heist_1797158821345",
+    "status": "lobby",
+    "createdAt": 1797158821347,
+    "players": [
+      {
+        "id": "heist_1797158821345",
+        "name": "Agent",
+        "animal": "wolf",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": null
+  },
+  "6USHGT": {
+    "code": "6USHGT",
+    "hostId": "p_6bbfyjvs",
+    "status": "lobby",
+    "createdAt": 1797175050939,
+    "players": [
+      {
+        "id": "p_6bbfyjvs",
+        "name": "Wordsmith",
+        "animal": "owl",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      },
+      {
+        "id": "p_6ru6nn95",
+        "name": "Guest",
+        "animal": "fox",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": null
+  },
+  "VBE5JB": {
+    "code": "VBE5JB",
+    "hostId": "p_6ru6nn95",
+    "status": "playing",
+    "createdAt": 1797175202726,
+    "players": [
+      {
+        "id": "p_6ru6nn95",
+        "name": "Wordsmith",
+        "animal": "owl",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      },
+      {
+        "id": "p_6bbfyjvs",
+        "name": "Guest",
+        "animal": "fox",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": {
+      "words": [],
+      "requiredLetter": null,
+      "turnIndex": 0
+    }
+  },
+  "T27W8A": {
+    "code": "T27W8A",
+    "hostId": "p_6ru6nn95",
+    "status": "playing",
+    "createdAt": 1797175253107,
+    "players": [
+      {
+        "id": "p_6ru6nn95",
+        "name": "Wordsmith",
+        "animal": "owl",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      },
+      {
+        "id": "p_6bbfyjvs",
+        "name": "Guest",
+        "animal": "bear",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": {
+      "words": [],
+      "requiredLetter": null,
+      "turnIndex": 0
+    }
+  },
+  "P8MMDH": {
+    "code": "P8MMDH",
+    "hostId": "p_6bbfyjvs",
+    "status": "lobby",
+    "createdAt": 1797175351251,
+    "players": [
+      {
+        "id": "p_6bbfyjvs",
+        "name": "Wordsmith",
+        "animal": "owl",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": null
+  },
+  "PFEMK8": {
+    "code": "PFEMK8",
+    "hostId": "p_6ru6nn95",
+    "status": "playing",
+    "createdAt": 1797175419511,
+    "players": [
+      {
+        "id": "p_6ru6nn95",
+        "name": "Wordsmith",
+        "animal": "owl",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      },
+      {
+        "id": "p_6bbfyjvs",
+        "name": "Guest",
+        "animal": "fox",
+        "isBot": false,
+        "hand": [],
+        "saidUno": false
+      }
+    ],
+    "game": {
+      "words": [
+        "hi"
+      ],
+      "requiredLetter": "i",
+      "turnIndex": 1
+    },
+    "gameType": "wordchain"
+  }
+}

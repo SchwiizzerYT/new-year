@@ -1,0 +1,643 @@
+{
+  "characters": {
+    "knight": {
+      "idle": [
+        {
+          "file": "assets/characters/knight/idle_0.png",
+          "w": 90,
+          "h": 75
+        },
+        {
+          "file": "assets/characters/knight/idle_1.png",
+          "w": 87,
+          "h": 83
+        },
+        {
+          "file": "assets/characters/knight/idle_2.png",
+          "w": 87,
+          "h": 82
+        },
+        {
+          "file": "assets/characters/knight/idle_3.png",
+          "w": 82,
+          "h": 73
+        }
+      ],
+      "run": [
+        {
+          "file": "assets/characters/knight/run_0.png",
+          "w": 96,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/knight/run_1.png",
+          "w": 77,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/knight/run_2.png",
+          "w": 89,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/knight/run_3.png",
+          "w": 79,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/knight/run_4.png",
+          "w": 83,
+          "h": 73
+        }
+      ],
+      "attack": [
+        {
+          "file": "assets/characters/knight/attack_0.png",
+          "w": 84,
+          "h": 86
+        },
+        {
+          "file": "assets/characters/knight/attack_1.png",
+          "w": 324,
+          "h": 86
+        }
+      ],
+      "special": [
+        {
+          "file": "assets/characters/knight/special_0.png",
+          "w": 88,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/knight/special_1.png",
+          "w": 324,
+          "h": 79
+        }
+      ]
+    },
+    "sorceress": {
+      "idle": [
+        {
+          "file": "assets/characters/sorceress/idle_0.png",
+          "w": 65,
+          "h": 71
+        },
+        {
+          "file": "assets/characters/sorceress/idle_1.png",
+          "w": 75,
+          "h": 71
+        },
+        {
+          "file": "assets/characters/sorceress/idle_2.png",
+          "w": 74,
+          "h": 71
+        },
+        {
+          "file": "assets/characters/sorceress/idle_3.png",
+          "w": 87,
+          "h": 70
+        }
+      ],
+      "run": [
+        {
+          "file": "assets/characters/sorceress/run_0.png",
+          "w": 438,
+          "h": 84
+        }
+      ],
+      "attack": [
+        {
+          "file": "assets/characters/sorceress/attack_0.png",
+          "w": 67,
+          "h": 86
+        },
+        {
+          "file": "assets/characters/sorceress/attack_1.png",
+          "w": 84,
+          "h": 86
+        },
+        {
+          "file": "assets/characters/sorceress/attack_2.png",
+          "w": 230,
+          "h": 86
+        }
+      ],
+      "special": [
+        {
+          "file": "assets/characters/sorceress/special_0.png",
+          "w": 67,
+          "h": 86
+        },
+        {
+          "file": "assets/characters/sorceress/special_1.png",
+          "w": 73,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/sorceress/special_2.png",
+          "w": 90,
+          "h": 83
+        },
+        {
+          "file": "assets/characters/sorceress/special_3.png",
+          "w": 75,
+          "h": 77
+        }
+      ]
+    },
+    "goblin": {
+      "idle": [
+        {
+          "file": "assets/characters/goblin/idle_0.png",
+          "w": 80,
+          "h": 70
+        },
+        {
+          "file": "assets/characters/goblin/idle_1.png",
+          "w": 83,
+          "h": 70
+        },
+        {
+          "file": "assets/characters/goblin/idle_2.png",
+          "w": 81,
+          "h": 70
+        },
+        {
+          "file": "assets/characters/goblin/idle_3.png",
+          "w": 80,
+          "h": 70
+        }
+      ],
+      "run": [
+        {
+          "file": "assets/characters/goblin/run_0.png",
+          "w": 70,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/goblin/run_1.png",
+          "w": 68,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/goblin/run_2.png",
+          "w": 87,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/goblin/run_3.png",
+          "w": 91,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/goblin/run_4.png",
+          "w": 85,
+          "h": 72
+        }
+      ],
+      "attack": [
+        {
+          "file": "assets/characters/goblin/attack_0.png",
+          "w": 81,
+          "h": 72
+        },
+        {
+          "file": "assets/characters/goblin/attack_1.png",
+          "w": 181,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/goblin/attack_2.png",
+          "w": 173,
+          "h": 84
+        }
+      ],
+      "special": [
+        {
+          "file": "assets/characters/goblin/special_0.png",
+          "w": 80,
+          "h": 90
+        },
+        {
+          "file": "assets/characters/goblin/special_1.png",
+          "w": 88,
+          "h": 82
+        },
+        {
+          "file": "assets/characters/goblin/special_2.png",
+          "w": 87,
+          "h": 73
+        },
+        {
+          "file": "assets/characters/goblin/special_3.png",
+          "w": 78,
+          "h": 67
+        },
+        {
+          "file": "assets/characters/goblin/special_4.png",
+          "w": 79,
+          "h": 79
+        }
+      ]
+    },
+    "snowman": {
+      "idle": [
+        {
+          "file": "assets/characters/snowman/idle_0.png",
+          "w": 79,
+          "h": 72
+        },
+        {
+          "file": "assets/characters/snowman/idle_1.png",
+          "w": 75,
+          "h": 72
+        },
+        {
+          "file": "assets/characters/snowman/idle_2.png",
+          "w": 75,
+          "h": 72
+        },
+        {
+          "file": "assets/characters/snowman/idle_3.png",
+          "w": 75,
+          "h": 72
+        }
+      ],
+      "run": [
+        {
+          "file": "assets/characters/snowman/run_0.png",
+          "w": 79,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/snowman/run_1.png",
+          "w": 85,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/snowman/run_2.png",
+          "w": 90,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/snowman/run_3.png",
+          "w": 87,
+          "h": 84
+        },
+        {
+          "file": "assets/characters/snowman/run_4.png",
+          "w": 93,
+          "h": 70
+        }
+      ],
+      "attack": [
+        {
+          "file": "assets/characters/snowman/attack_0.png",
+          "w": 81,
+          "h": 86
+        },
+        {
+          "file": "assets/characters/snowman/attack_1.png",
+          "w": 86,
+          "h": 86
+        },
+        {
+          "file": "assets/characters/snowman/attack_2.png",
+          "w": 188,
+          "h": 85
+        },
+        {
+          "file": "assets/characters/snowman/attack_3.png",
+          "w": 91,
+          "h": 85
+        }
+      ],
+      "special": [
+        {
+          "file": "assets/characters/snowman/special_0.png",
+          "w": 75,
+          "h": 83
+        },
+        {
+          "file": "assets/characters/snowman/special_1.png",
+          "w": 80,
+          "h": 65
+        },
+        {
+          "file": "assets/characters/snowman/special_2.png",
+          "w": 79,
+          "h": 62
+        },
+        {
+          "file": "assets/characters/snowman/special_3.png",
+          "w": 78,
+          "h": 61
+        },
+        {
+          "file": "assets/characters/snowman/special_4.png",
+          "w": 100,
+          "h": 68
+        }
+      ]
+    }
+  },
+  "env": {
+    "ground": [
+      {
+        "file": "assets/env/ground_0.png",
+        "w": 67,
+        "h": 63
+      },
+      {
+        "file": "assets/env/ground_1.png",
+        "w": 66,
+        "h": 63
+      },
+      {
+        "file": "assets/env/ground_2.png",
+        "w": 65,
+        "h": 63
+      },
+      {
+        "file": "assets/env/ground_3.png",
+        "w": 65,
+        "h": 63
+      },
+      {
+        "file": "assets/env/ground_4.png",
+        "w": 64,
+        "h": 63
+      },
+      {
+        "file": "assets/env/ground_5.png",
+        "w": 65,
+        "h": 63
+      },
+      {
+        "file": "assets/env/ground_6.png",
+        "w": 65,
+        "h": 47
+      },
+      {
+        "file": "assets/env/ground_7.png",
+        "w": 65,
+        "h": 49
+      },
+      {
+        "file": "assets/env/ground_8.png",
+        "w": 65,
+        "h": 42
+      },
+      {
+        "file": "assets/env/ground_9.png",
+        "w": 65,
+        "h": 46
+      }
+    ],
+    "pavement": [
+      {
+        "file": "assets/env/pavement_0.png",
+        "w": 67,
+        "h": 65
+      },
+      {
+        "file": "assets/env/pavement_1.png",
+        "w": 64,
+        "h": 65
+      },
+      {
+        "file": "assets/env/pavement_2.png",
+        "w": 64,
+        "h": 64
+      },
+      {
+        "file": "assets/env/pavement_3.png",
+        "w": 66,
+        "h": 66
+      },
+      {
+        "file": "assets/env/pavement_4.png",
+        "w": 63,
+        "h": 64
+      },
+      {
+        "file": "assets/env/pavement_5.png",
+        "w": 64,
+        "h": 65
+      },
+      {
+        "file": "assets/env/pavement_6.png",
+        "w": 63,
+        "h": 65
+      },
+      {
+        "file": "assets/env/pavement_7.png",
+        "w": 65,
+        "h": 65
+      }
+    ],
+    "castle": [
+      {
+        "file": "assets/env/castle_0.png",
+        "w": 64,
+        "h": 62
+      },
+      {
+        "file": "assets/env/castle_1.png",
+        "w": 64,
+        "h": 62
+      },
+      {
+        "file": "assets/env/castle_2.png",
+        "w": 64,
+        "h": 65
+      },
+      {
+        "file": "assets/env/castle_3.png",
+        "w": 64,
+        "h": 64
+      },
+      {
+        "file": "assets/env/castle_4.png",
+        "w": 64,
+        "h": 64
+      },
+      {
+        "file": "assets/env/castle_5.png",
+        "w": 29,
+        "h": 64
+      },
+      {
+        "file": "assets/env/castle_6.png",
+        "w": 29,
+        "h": 64
+      },
+      {
+        "file": "assets/env/castle_7.png",
+        "w": 29,
+        "h": 64
+      },
+      {
+        "file": "assets/env/castle_8.png",
+        "w": 138,
+        "h": 54
+      },
+      {
+        "file": "assets/env/castle_9.png",
+        "w": 64,
+        "h": 64
+      },
+      {
+        "file": "assets/env/castle_10.png",
+        "w": 64,
+        "h": 64
+      }
+    ],
+    "wood": [
+      {
+        "file": "assets/env/wood_0.png",
+        "w": 65,
+        "h": 64
+      },
+      {
+        "file": "assets/env/wood_1.png",
+        "w": 65,
+        "h": 64
+      },
+      {
+        "file": "assets/env/wood_2.png",
+        "w": 64,
+        "h": 62
+      },
+      {
+        "file": "assets/env/wood_3.png",
+        "w": 64,
+        "h": 62
+      },
+      {
+        "file": "assets/env/wood_4.png",
+        "w": 65,
+        "h": 64
+      },
+      {
+        "file": "assets/env/wood_5.png",
+        "w": 66,
+        "h": 63
+      },
+      {
+        "file": "assets/env/wood_6.png",
+        "w": 64,
+        "h": 59
+      },
+      {
+        "file": "assets/env/wood_7.png",
+        "w": 65,
+        "h": 58
+      },
+      {
+        "file": "assets/env/wood_8.png",
+        "w": 66,
+        "h": 58
+      },
+      {
+        "file": "assets/env/wood_9.png",
+        "w": 66,
+        "h": 59
+      }
+    ],
+    "platforms": [
+      {
+        "file": "assets/env/platforms_0.png",
+        "w": 66,
+        "h": 43
+      },
+      {
+        "file": "assets/env/platforms_1.png",
+        "w": 66,
+        "h": 42
+      },
+      {
+        "file": "assets/env/platforms_2.png",
+        "w": 64,
+        "h": 45
+      },
+      {
+        "file": "assets/env/platforms_3.png",
+        "w": 65,
+        "h": 48
+      },
+      {
+        "file": "assets/env/platforms_4.png",
+        "w": 207,
+        "h": 50
+      },
+      {
+        "file": "assets/env/platforms_5.png",
+        "w": 68,
+        "h": 52
+      },
+      {
+        "file": "assets/env/platforms_6.png",
+        "w": 138,
+        "h": 52
+      }
+    ],
+    "props": [
+      {
+        "file": "assets/env/props_0.png",
+        "w": 44,
+        "h": 65
+      },
+      {
+        "file": "assets/env/props_1.png",
+        "w": 66,
+        "h": 60
+      },
+      {
+        "file": "assets/env/props_2.png",
+        "w": 55,
+        "h": 62
+      },
+      {
+        "file": "assets/env/props_3.png",
+        "w": 52,
+        "h": 64
+      },
+      {
+        "file": "assets/env/props_4.png",
+        "w": 51,
+        "h": 67
+      },
+      {
+        "file": "assets/env/props_5.png",
+        "w": 55,
+        "h": 60
+      },
+      {
+        "file": "assets/env/props_6.png",
+        "w": 55,
+        "h": 58
+      },
+      {
+        "file": "assets/env/props_7.png",
+        "w": 62,
+        "h": 56
+      }
+    ]
+  },
+  "ui": {
+    "btn_attack": "assets/ui/btn_attack.png",
+    "btn_special": "assets/ui/btn_special.png",
+    "btn_dash": "assets/ui/btn_dash.png",
+    "btn_jump": "assets/ui/btn_jump.png",
+    "btn_interact": "assets/ui/btn_interact.png",
+    "btn_pause": "assets/ui/btn_pause.png",
+    "btn_sound": "assets/ui/btn_sound.png",
+    "btn_restart": "assets/ui/btn_restart.png",
+    "btn_home": "assets/ui/btn_home.png",
+    "icon_heart": "assets/ui/icon_heart.png",
+    "icon_mana": "assets/ui/icon_mana.png",
+    "icon_coin": "assets/ui/icon_coin.png",
+    "icon_gift": "assets/ui/icon_gift.png"
+  }
+}
